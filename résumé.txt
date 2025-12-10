@@ -1,0 +1,7 @@
+résumé :
+moyenne général : 13.29
+min notes : 9.0
+max notes : 18.5
+les résultats montrent que Chloé est la meilleure étudiante moyenne 17,33/20 ,
+ l'épreuve la plus difficile  est E1 ,
+Alice et Chloé sont les seules qu'ont dépasser le seuil  12/20.
